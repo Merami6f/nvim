@@ -1,0 +1,40 @@
+{
+  "plugins": {
+    "fzf.vim": {
+      "rev": "d2a59a992a2455f609c0fde2ebd84427ea8f919a",
+      "src": "https://github.com/junegunn/fzf.vim"
+    },
+    "mason.nvim": {
+      "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+      "src": "https://github.com/mason-org/mason.nvim"
+    },
+    "minimalist": {
+      "rev": "74b50e01c4bbd38b45768bc97022f5e6764a3f37",
+      "src": "https://github.com/dikiaap/minimalist"
+    },
+    "nvim-lspconfig": {
+      "rev": "615d7b2712efb2f530a83a9d0466acafba6b1d6f",
+      "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "simple-dark": {
+      "rev": "6c376d8a96861b485151494433dc98b984fa0f8d",
+      "src": "https://github.com/zefei/simple-dark"
+    },
+    "tender.vim": {
+      "rev": "b66dc330aff998dff9d44459d84bc1c5f4304fcc",
+      "src": "https://github.com/jacoborus/tender.vim"
+    },
+    "wombat.vim": {
+      "rev": "653f92b927ccce6d321d3d95513ef1cbe2751cb1",
+      "src": "https://github.com/imsizon/wombat.vim"
+    },
+    "wombat256grf": {
+      "rev": "c54f6e5d6ef3e5b340ee830b5fe09633b044a23a",
+      "src": "https://github.com/gryf/wombat256grf"
+    },
+    "zengarden": {
+      "rev": "09903cd4995567c9249e6cfa51bf97a441f55a91",
+      "src": "https://github.com/tobi-wan-kenobi/zengarden"
+    }
+  }
+}
